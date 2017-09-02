@@ -1,0 +1,7 @@
+![](https://github.com/Angel-125/BARIS/wiki/BARISWTF.png)
+![](https://github.com/Angel-125/BARIS/wiki/BARISDefinitions.png)
+![](https://github.com/Angel-125/BARIS/wiki/BARISDefinitions2.png)
+![](https://github.com/Angel-125/BARIS/wiki/BARISCheckFrequency.png)
+![](https://github.com/Angel-125/BARIS/wiki/BARISAstronauts.png)
+![](https://github.com/Angel-125/BARIS/wiki/EventCards.png)
+![](https://github.com/Angel-125/BARIS/wiki/BARISEnable.png)
