@@ -14,7 +14,7 @@ Finally, BARIS's default settings might not appeal to everyone, but you can chan
 
 [Part Failures](https://github.com/Angel-125/BARIS/wiki/KSPedia-Part-Failures)
 
-[Catastrophic Failures](https://github.com/Angel-125/BARIS/wiki/KSPedi:-Catastrophic-Failures)
+[Catastrophic Failures](https://github.com/Angel-125/BARIS/wiki/KSPedia-Catastrophic-Failures)
 
 [GUI Controls](https://github.com/Angel-125/BARIS/wiki/KSPedia-GUI-Controls)
 
